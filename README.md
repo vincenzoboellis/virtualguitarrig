@@ -15,7 +15,7 @@ Premi **Play** per sentire la chitarra interna, oppure scegli "Ingresso audio" p
 ## Funzionalità
 
 **Chitarre**
-- 7 modelli: Stratocaster, Telecaster, Les Paul, SG, PRS, Superstrat e pickup attivi (stile).
+- 6 modelli con foto: Stratocaster, Telecaster, Les Paul, SG, PRS e una chitarra con pickup attivi (stile).
 - Configurazioni SSS, HSS, HSH, HH, SS; 12 tipi di pickup, coil split, selettore, volume, tono, legno, corde, accordatura, plettro.
 - Chitarra interna sintetizzata a guida d'onda (Karplus-Strong) con modello di pickup, 10 pattern dimostrativi e accordi cliccabili.
 - Chitarra reale tramite l'ingresso audio, con profili timbrici (solo equalizzazione), e importazione di file WAV/MP3.
@@ -42,6 +42,13 @@ Premi **Play** per sentire la chitarra interna, oppure scegli "Ingresso audio" p
 - Metronomo, tap tempo, accordatore cromatico, noise gate globale, EQ finale, limiter, meter con clipping, spettro e forma d'onda.
 - Registrazione in tempo reale ed esportazione WAV, oppure render offline più veloce del tempo reale.
 
+## Foto delle chitarre
+
+Ogni modello mostra una foto (ritagliata con sfondo trasparente, incorporata nel file). Le foto sono illustrative e mostrano strumenti dei rispettivi produttori: marchi e immagini appartengono ai legittimi proprietari. Se pubblichi o riutilizzi il progetto, assicurati di avere i diritti sulle immagini, oppure sostituiscile con foto tue.
+
+- **Sostituire una foto dal browser:** nella sezione Chitarra usa "Carica foto" sotto la foto. La foto viene ridimensionata e salvata solo nel tuo browser. "Ruota" la gira di 90 gradi, "Usa disegno" torna all'illustrazione se avevi caricato una tua foto.
+- **Nel codice:** le foto di default sono nell'oggetto `DEFAULT_PHOTOS` (data URL WebP) dentro `index.html`.
+
 ## Compatibilità
 
 | Funzione | Requisito |
@@ -65,7 +72,7 @@ Se il browser non riesce a caricare l'AudioWorklet (ad esempio aprendo il file d
 - Tutti i modelli sono **approssimazioni DSP** ispirate a categorie di apparecchi: non sono repliche fedeli di hardware analogico.
 - I profili timbrici per la chitarra reale sono solo equalizzazioni.
 - L'harmonizer in modo Scala funziona su una nota alla volta ed è sperimentale; octaver e pitch shifter sono granulari e hanno qualche decina di millisecondi di latenza.
-- Le immagini delle chitarre e dei pedali sono illustrazioni in SVG/CSS, non foto.
+- Le foto mostrano modelli reali e non cambiano con i pickup scelti; i pedali sono illustrazioni in CSS.
 - La latenza reale dipende da browser, sistema operativo e scheda audio.
 
 ## Marchi
@@ -74,7 +81,7 @@ Nomi come Stratocaster, Telecaster, Les Paul, SG, PRS e simili sono marchi dei r
 
 ## Licenza
 
-Rilasciato con licenza [MIT](LICENSE).
+Rilasciato con licenza [MIT](LICENSE). Il carattere [Instrument Sans](https://github.com/Instrument/instrument-sans), incorporato nel file, è distribuito con licenza SIL Open Font License 1.1.
 
 ---
 
